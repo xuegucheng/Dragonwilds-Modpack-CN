@@ -1,0 +1,11 @@
+# 法律符文补给。退出游戏后编辑本文件，保持 UTF-8 编码。
+# true 开启，false 关闭。补给所得符文在卸载后仍会保留。
+Enabled = true
+# 符文不足时补到以下数量
+TargetCount = 500
+# 默认只补法律符文
+Runes = law
+# 检查间隔（毫秒）
+TickMs = 1000
+# 详细日志
+Verbose = false

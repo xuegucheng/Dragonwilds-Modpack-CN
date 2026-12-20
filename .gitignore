@@ -1,0 +1,9 @@
+Mods/*
+!Mods/.gitkeep
+*.zip
+*.sav
+*.dll
+*.exe
+*.pak
+*.ucas
+*.utoc
